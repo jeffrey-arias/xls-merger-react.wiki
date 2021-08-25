@@ -1,7 +1,6 @@
 Set up the date range of the data files from this page:
 
-![Date Range Page](https://i.ibb.co/cCvWRjC/XLS-Merger-Date-Range.png)
-
+![](https://i.ibb.co/51WJmqs/XLS-Merger-Date-Range.png)
 The app pulls the data from a Java REST API 
 _(Java was chosen since this is a heavy file I/O operation and Node is too slow for that)_
 
